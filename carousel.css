@@ -26,6 +26,14 @@ body {
 .carousel-item {
   height: 32rem;
 }
+/* Crop the photos instead of stretching them */
+.carousel-item > img {
+  object-fit: cover;
+}
+/* Keep the aspect ratio of images that shrink on narrow screens */
+.marketing .img-fluid {
+  height: auto;
+}
 
 
 /* MARKETING CONTENT
